@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anneliese Lu — CV</title>
+<style>
+  @page { size: letter; margin: 0.7in 0.75in; }
+  :root { --ink: #1a1a1a; --muted: #555; --rule: #d8d8d8; --link: #33506b; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background: #ffffff;
+    line-height: 1.45;
+    font-size: 15px;
+    margin: 0;
+  }
+  .page { max-width: 760px; margin: 0 auto; padding: 56px 28px 72px; }
+  header { margin-bottom: 20px; }
+  h1 { font-size: 27px; font-weight: 700; letter-spacing: 0.01em; margin: 0 0 4px; }
+  .contact { color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+  .contact a { color: var(--link); text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  h2 {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase;
+    color: var(--ink);
+    margin: 26px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 9px; }
+  .lead { margin-bottom: 4px; }
+  .entry { margin: 0 0 13px; }
+  .entry .top { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+  .entry .role { font-weight: 700; }
+  .entry .when { color: var(--muted); font-size: 13.5px; white-space: nowrap; }
+  .entry .sub { font-style: italic; color: var(--ink); margin: 1px 0 4px; }
+  .entry a { color: var(--link); text-decoration: none; }
+  .entry a:hover { text-decoration: underline; }
+  ul { margin: 4px 0 0; padding-left: 18px; }
+  li { margin: 0 0 4px; }
+  .note { font-style: italic; color: var(--ink); margin: 3px 0 0; }
+  .pub { margin: 0 0 10px; }
+  .pub .venue { font-style: italic; }
+  .skills p { margin: 0 0 4px; }
+  @media print {
+    body { font-size: 10.3pt; line-height: 1.34; }
+    .page { max-width: none; margin: 0; padding: 0; }
+    h1 { font-size: 19pt; }
+    h2 { font-size: 9pt; margin: 15pt 0 5pt; }
+    a { color: #000; }
+    .entry, .pub { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>Anneliese Lu</h1>
+  <div class="contact">
+    Shanghai, China<br>
+    <a href="mailto:yl668@cornell.edu">yl668@cornell.edu</a> ·
+    <a href="https://github.com/asagarasu">github.com/asagarasu</a> ·
+    ORCID <a href="https://orcid.org/0009-0003-4185-8599">0009-0003-4185-8599</a>
+  </div>
+</header>
+
+<section>
+  <h2>Research interests</h2>
+  <p class="lead">Computational cognitive science of control and reasoning. I work on how a held goal becomes a binding constraint on action, on the faculties a language model still lacks when a mind is taken as a federation of communicating systems, and on making such control something a network learns rather than something scripted from outside.</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="top"><span class="role">Cornell University &mdash; B.S. Computer Science, Minor in Fine Arts</span><span class="when">May 2021</span></div>
+    <p class="lead"><em>Cum laude</em>; Dean's List, 6 of 8 semesters; GPA 3.74/4.00.</p>
+    <p class="note">Undergraduate research, Prof. Claire Cardie's group (2019&ndash;2020): built and evaluated neural summarization models, Hierarchical Bidirectional Transformers and Seq2Seq with attention, and the large-scale data pipelines behind them, collecting and cleaning text from Reddit and from raw HTML, on the summarization of casual personal writing and of institutional policy.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Research</h2>
+  <div class="entry">
+    <div class="top"><span class="role">Decision-slicing: a probe on goal neglect in language-model agents</span><span class="when">2026</span></div>
+    <p class="sub">Sole author.</p>
+    <p>Splitting a model's per-step decision into role-typed questions and holding one commitment in force takes a 9B model from none of five to four of five on an errand it otherwise abandons, weights unchanged, matching an unscaffolded mixture-of-experts model almost four times its size at constant per-step cost (Qwen3.5, 2B&ndash;35B). Two-pager and code/data: <a href="https://github.com/asagarasu/decision-slicing">github.com/asagarasu/decision-slicing</a>.</p>
+  </div>
+  <div class="entry">
+    <div class="top"><span class="role">STRATA: an instrument for the typed axes along which a translation keeps or loses its source</span><span class="when">2026</span></div>
+    <p class="sub">With Xiaochen Zhao.</p>
+    <p>A single embedding cosine flattens the directions of meaning a reader registers and cannot single any of them out. STRATA reads them as typed axes instead. In a census of 64 translation pairs, translators keep the colour axis in 88 percent of the lines that carry it, and recreate a line's sound in all seven renderings of one line where the probe cannot detect it in the source. Code: <a href="https://github.com/asagarasu/strata-dhd2027">github.com/asagarasu/strata-dhd2027</a>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Publications</h2>
+  <div class="pub">
+    <strong>SUMSUM@FNS-2020 Shared Task.</strong> Siyan Zheng, <strong>Anneliese Lu</strong>, Claire Cardie. <span class="venue">1st Joint Workshop on Financial Narrative Processing &amp; MultiLing Financial Summarisation (FNP-FNS), COLING 2020</span>, pp. 148&ndash;152. A section-based extractive financial-report summarization system; ranked 1st on ROUGE-2 and 2nd on ROUGE-SU4 among official submissions.
+  </div>
+  <div class="pub">
+    <strong>Taming Hybrid-Cloud Fast and Scalable Graph Analytics at Twitter.</strong> Chunxu Tang, Yao Li, Zhenxiao Luo, Mainak Ghosh, Huijun Wu, Lu Zhang, <strong>Anneliese Lu</strong>, Ruchin Kabra, Nikhil Kantibhai Navadiya, Prachi Mishra, Prateek Mukhedkar, and Vrushali Channapattan. <span class="venue">IEEE Global Communications Conference (GLOBECOM)</span>, 2022, pp. 498&ndash;503. As owner of the production Druid clusters, supplied and ran the graph data the platform's analysis depended on, for graphs from thousands to hundreds of billions of edges.
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="top"><span class="role">Netflix &mdash; Software Engineer</span><span class="when">Sept 2024 &ndash; Apr 2026</span></div>
+    <p class="sub">Gusto, Netflix's Tier-0 server-driven-UI platform and de facto API gateway: it orchestrates 25+ backend microservices into one coherent response behind every discovery surface, at ~600K peak QPS.</p>
+    <ul>
+      <li>Diagnosed a silent data-correctness bug that dropped whole entity types from a user-facing feature, traced it to a type-bound data model, and re-architected the integration to be type-agnostic, shipped behind a feature flag with full integration coverage.</li>
+      <li>Led a zero-downtime identity-system migration, running shadow-traffic comparison against production to verify full behavioral parity before cutover.</li>
+      <li>Designed an N&times;M paginated GraphQL schema pattern adopted as the platform-wide standard, and authored the federated-schema deploy playbook adopted across teams.</li>
+      <li>Built channel-resolution and event-pipeline infrastructure for Netflix's live broadcasting, with independent rollout controls across five content-evidence types.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="top"><span class="role">Pinterest &mdash; Software Engineer</span><span class="when">Aug 2022 &ndash; Sept 2024</span></div>
+    <p class="sub">Ads serving platform.</p>
+    <ul>
+      <li>Led end-to-end development of <strong>AdsDebug2</strong>, an internal diagnostic platform (100+ weekly-active engineer users) that became the primary interface for validating advertiser spend against campaign targets and surfacing data discrepancies for cross-team resolution.</li>
+      <li>Owned the feature-expansion and prediction-generation components of <strong>AdMixer</strong>, Pinterest's next-generation ML-backed ads-serving system, and contributed to its zero-downtime rebuild from a monolithic serving pipeline into a graph of specialized, independently-owned components.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="top"><span class="role">Twitter &mdash; Software Engineer</span><span class="when">Jul 2021 &ndash; Aug 2022 (Intern Jun&ndash;Aug 2020)</span></div>
+    <p>Managed 12 production Druid clusters across Aurora and GCP; built a self-service Druid ingestion UI into the EagleEye observability platform; improved cluster cost efficiency over 50% through utilization analysis; automated backup pipelines in Python, cutting effort and storage cost 90%.</p>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <p><strong>ML / AI:</strong> PyTorch, TensorFlow; end-to-end deployment of open-weights LLMs (quantization, GGUF conversion, GPU and CPU-offload serving via llama.cpp) on self-managed hardware.</p>
+  <p><strong>Languages:</strong> Python, Java, TypeScript, Scala, OCaml, C.</p>
+  <p><strong>Systems / infra:</strong> GraphQL, React; Kubernetes, Docker, Terraform, AWS, GCP, Druid, BigQuery, Hadoop, Spark.</p>
+  <p><strong>Spoken:</strong> English (bilingual), Mandarin (native), Japanese (intermediate).</p>
+</section>
+
+</div>
+</body>
+</html>
